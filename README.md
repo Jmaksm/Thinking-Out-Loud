@@ -4,7 +4,7 @@ This self-contained educational site turns the supplied Brain2Speech-Net researc
 
 ## Open or publish
 
-Open `index.html` in a browser. It runs locally without an account, API key, or build process. For GitHub Pages: create a public repository, upload `index.html` and this README to the repository root, and enable **Settings → Pages → Deploy from a branch → main → /(root)**. The research library is linked in the site navigation and at the same URL followed by `#resources`. The 52-source topic-colored timeline is accessible at `#timeline`; it includes the two related studies that are not in the original library. Undated resources are shown separately.
+Open `index.html` in a browser. It runs locally without an account, API key, or build process. The research library is linked in the site navigation and at the same URL followed by `#resources`. The 52-source topic-colored timeline is accessible at `#timeline`; it includes the two related studies that are not in the original library. Undated resources are shown separately.
 
 ## What this educational demo does
 
@@ -20,4 +20,8 @@ The paper reports offline evaluation on prompted attempted-speech data from one 
 
 ## Attribution
 
-The architecture figure was supplied by the user and is attributed to the cited preprint. The user-provided transparent version is embedded directly; the ambient background adapts to the viewport and respects reduced-motion settings. The educational software was created with generative AI assistance for Julia Maksimowicz's NeuroAI project. Links to the original research papers, reviews, datasets and code are provided within the site.
+The architecture figure was supplied by the user and is attributed to the cited preprint. The user-provided transparent version is embedded directly; the ambient background adapts to the viewport and respects reduced-motion settings. The educational software was created with gen AI assistance for Julia's NeuroAI project. Links to the original research papers, reviews, datasets and code are provided within the site.
+
+## The _why_ and the _how_
+
+I created this web app to explore how neuroscience and AI can work together to help restore communication through neural decoding. Drawing on my research, I turned the Brain2Speech-Net architecture into an interactive guide with simplified simulations of its key components for an inquisitive learner to play with it ang engage in sequential stages of the framework with the ease of finding supporting literature of interest!
